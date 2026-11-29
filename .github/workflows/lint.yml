@@ -1,0 +1,8 @@
+# what is the goal of your workflow
+# Goal : whenever someone chnages the python code the liner will check if the syntax , format, indentation is correct or not
+
+name: Auto Linter 
+
+on: 
+  push:  
+    paths:"*.py"
